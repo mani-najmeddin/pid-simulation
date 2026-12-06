@@ -1,0 +1,4 @@
+controller,max_deviation_degC,recovery_time_s,iae
+Ziegler-Nichols PID,2.08,17.5,35.8
+SIMC PI,3.26,91.0,235.7
+Optimized PID,2.86,48.5,112.2

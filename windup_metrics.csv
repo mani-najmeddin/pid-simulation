@@ -1,0 +1,3 @@
+variant,overshoot_percent,settling_time_s,iae
+with anti-windup,0.6,101.0,8865.0
+without anti-windup,24.3,367.0,17423.0
